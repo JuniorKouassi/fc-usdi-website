@@ -1,0 +1,18 @@
+// FC USDI — Ligue 1 Côte d'Ivoire data service (separate from the static website).
+// Deploy from this folder:  npx wrangler deploy
+{
+  "name": "fcusdi-ligue1",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "kv_namespaces": [
+    { "binding": "LIGUE1", "id": "197e13e79deb40fea44a129420cd2edb" }
+  ],
+  // refresh the data at 07:00, 13:00, 17:30, 20:00 and 22:30 UTC (Abidjan time = UTC)
+  "triggers": {
+    "crons": ["0 7,13,20 * * *", "30 17,22 * * *"]
+  },
+  "routes": [
+    { "pattern": "fcusdi.org/api/ligue1*", "zone_name": "fcusdi.org" }
+  ],
+  "observability": { "enabled": true }
+}

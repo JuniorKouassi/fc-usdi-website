@@ -1,0 +1,71 @@
+/* Ligue 1 Côte d'Ivoire page — uses the site variables from style.css */
+.l1-head { display:flex; justify-content:space-between; align-items:flex-end; gap:1.5rem; flex-wrap:wrap; }
+.l1-meta { display:flex; gap:0.6rem; flex-wrap:wrap; }
+.l1-chip { border:1px solid var(--dark); background:var(--black-mid); padding:0.5rem 0.8rem; font-size:0.78rem; color:var(--gray-4); white-space:nowrap; }
+.l1-chip b { color:var(--white); font-weight:600; }
+.l1-live { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--green); margin-right:0.45rem; animation:l1-pulse 1.6s infinite; }
+@keyframes l1-pulse { 50% { opacity:0.25; } }
+@media (prefers-reduced-motion: reduce) { .l1-live { animation:none; } }
+
+.l1-section { padding:2rem 0 3rem; }
+.l1-tabs { display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.25rem; }
+.l1-tab { font:600 0.78rem var(--font-body); letter-spacing:0.05em; text-transform:uppercase; padding:0.7rem 1.1rem; min-height:44px; background:var(--black-mid); border:1px solid var(--dark); color:var(--gray-4); cursor:pointer; transition:all var(--transition); }
+.l1-tab:hover { border-color:var(--gold); color:var(--white); }
+.l1-tab[aria-selected="true"] { background:var(--gold); border-color:var(--gold); color:#000; }
+
+.l1-state { color:var(--gray-4); padding:3rem 0; text-align:center; }
+.l1-grid { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:1.5rem; align-items:start; }
+.l1-grid.one { grid-template-columns:minmax(0,1fr); max-width:820px; }
+.l1-grid[hidden], .l1-box[hidden], .l1-state[hidden] { display:none; }
+.l1-box { background:var(--black-light); border:1px solid var(--dark); border-top:2px solid var(--gold); min-width:0; }
+.l1-boxh { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 1.1rem; border-bottom:1px solid var(--dark); }
+.l1-boxh h2 { font:1.6rem/1 var(--font-display); letter-spacing:0.04em; margin:0; }
+.l1-boxh small { color:var(--gray-3); font-size:0.78rem; white-space:nowrap; }
+
+.l1-scroll { overflow-x:auto; }
+.l1-table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:0.88rem; }
+.l1-table th { font-size:0.68rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--gray-3); text-align:center; padding:0.65rem 0.4rem; border-bottom:1px solid var(--dark); white-space:nowrap; }
+.l1-table td { padding:0.6rem 0.4rem; text-align:center; border-bottom:1px solid #181818; white-space:nowrap; }
+.l1-table th.l, .l1-table td.l { text-align:left; }
+.l1-table tbody tr:hover td { background:#151515; }
+.l1-table td.pos { width:2.6rem; font-weight:700; color:var(--gray-4); }
+.l1-table tr.z1 td.pos { box-shadow:inset 3px 0 0 var(--gold); color:var(--white); }
+.l1-table tr.z2 td.pos { box-shadow:inset 3px 0 0 #8a6a12; color:var(--white); }
+.l1-table td.club { font-weight:600; }
+.l1-clubc { display:flex; align-items:center; gap:0.6rem; }
+.l1-table td.pts { font:1.35rem/1 var(--font-display); color:var(--gold); letter-spacing:0.02em; }
+.l1-badge { width:24px; height:24px; object-fit:contain; flex:none; display:inline-block; }
+.l1-form { display:inline-flex; gap:3px; }
+.l1-form i { width:18px; height:18px; display:grid; place-items:center; font:700 0.6rem/1 var(--font-body); font-style:normal; color:#000; border-radius:2px; }
+.l1-form .f-W { background:var(--green); }
+.l1-form .f-D { background:#777; }
+.l1-form .f-L { background:var(--red); }
+
+.l1-legend { display:flex; gap:1.1rem; flex-wrap:wrap; padding:0.9rem 1.1rem; font-size:0.78rem; color:var(--gray-4); }
+.l1-legend span::before { content:''; display:inline-block; width:10px; height:10px; margin-right:0.45rem; vertical-align:-1px; }
+.l1-legend .lg1::before { background:var(--gold); }
+.l1-legend .lg2::before { background:#8a6a12; }
+.l1-legend .lg0::before { display:none; }
+
+.l1-match { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:0.6rem; align-items:center; padding:0.8rem 1.1rem; border-bottom:1px solid #181818; font-size:0.86rem; }
+.l1-match .h { display:flex; align-items:center; justify-content:flex-end; gap:0.5rem; text-align:right; font-weight:600; }
+.l1-match .a { display:flex; align-items:center; gap:0.5rem; font-weight:600; }
+.l1-match .h .l1-badge, .l1-match .a .l1-badge { width:20px; height:20px; }
+.l1-match .sc { font:1.4rem/1 var(--font-display); background:#000; border:1px solid var(--dark); padding:0.35rem 0.6rem; min-width:3.8rem; text-align:center; white-space:nowrap; }
+.l1-match .sc.t { font:600 0.8rem/1 var(--font-body); color:var(--gold); padding:0.55rem 0.6rem; }
+.l1-match .d { grid-column:1 / -1; text-align:center; font-size:0.72rem; color:var(--gray-3); margin-top:-0.2rem; }
+.l1-empty { padding:2rem 1.1rem; color:var(--gray-4); text-align:center; }
+.l1-source { margin-top:1.25rem; font-size:0.75rem; color:var(--gray-3); }
+
+@media (max-width: 900px) {
+  .l1-grid { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width: 600px) {
+  .l1-table .hs { display:none; }
+  .l1-table td, .l1-table th { padding:0.55rem 0.3rem; font-size:0.8rem; }
+  .l1-table td.pts { font-size:1.15rem; }
+  .l1-badge { width:20px; height:20px; }
+  .l1-match { padding:0.7rem 0.8rem; font-size:0.8rem; }
+  .l1-match .h .l1-badge, .l1-match .a .l1-badge { display:none; }
+  .l1-tab { flex:1 1 auto; padding:0.6rem 0.7rem; }
+}
