@@ -1,0 +1,106 @@
+/* ── SCROLL HERO ──
+   The section is tall; the stage sticks under the navbar while the visitor
+   scrolls through it. js/hero-scroll.js maps scroll progress (0..1) to the
+   camera move (zoom + crossfade) and the three text phases. */
+.hs {
+  --hs-top: 60px;      /* sticky navbar height */
+  --hs-bottom: 0px;    /* fixed bottom nav on phones */
+  position: relative;
+  height: 340vh;
+  background: var(--black);
+}
+.hs-stage {
+  position: sticky;
+  top: var(--hs-top);
+  height: calc(100vh - var(--hs-top) - var(--hs-bottom));
+  height: calc(100svh - var(--hs-top) - var(--hs-bottom));
+  min-height: 420px;
+  overflow: hidden;
+  perspective: 1200px;
+}
+/* Square scene that always covers the stage (images are square) */
+.hs-box {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100vw, 100svh);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+}
+.hs-box img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  will-change: transform, opacity;
+}
+.hs-box .hs-fin, .hs-box .hs-crest { opacity: 0; }
+.hs-box .hs-crest { inset: auto; left: 34.6%; top: 27%; width: 30%; height: auto; }
+.hs-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(8,8,8,.75), rgba(8,8,8,0) 55%),
+    linear-gradient(rgba(8,8,8,0) 55%, rgba(8,8,8,.85));
+  pointer-events: none;
+}
+
+/* Text phases */
+.hs-card {
+  position: absolute;
+  opacity: 0;
+  z-index: 2;
+  text-shadow: 0 2px 18px #000, 0 1px 3px #000;
+  will-change: opacity, transform;
+}
+.hs-p1 { left: clamp(16px, 5vw, 80px); bottom: 18%; max-width: 620px; opacity: 1; }
+.hs-p2 { right: clamp(16px, 5vw, 80px); top: 22%; max-width: 460px; text-align: right; }
+.hs-p3 { left: 0; right: 0; bottom: 120px; text-align: center; padding: 0 16px; pointer-events: none; }
+.hs-season { color: var(--gold); font-size: .8rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; margin-bottom: .6rem; }
+.hs-title { font-family: var(--font-display); font-size: clamp(4rem, 9vw, 7.5rem); line-height: .88; color: #fff; margin-bottom: 1rem; }
+.hs-title em { color: var(--gold); font-style: normal; }
+.hs-sub { font-size: 1rem; color: rgba(255,255,255,.85); }
+.hs-h2 { font-family: var(--font-display); font-size: clamp(2.6rem, 5.5vw, 4.6rem); line-height: .95; color: #fff; margin-bottom: .6rem; }
+.hs-teams { display: flex; gap: .6rem; justify-content: flex-end; flex-wrap: wrap; margin-top: 1rem; }
+.hs-teams span { border: 1px solid var(--gold); color: var(--gold); background: rgba(0,0,0,.55); padding: .35rem .9rem; border-radius: 99px; font-weight: 700; font-size: .85rem; text-shadow: none; }
+.hs-p3 .hero-ctas { justify-content: center; }
+.hs-p3 .btn-hero-primary, .hs-p3 .btn-hero-ghost { font-size: .9rem; padding: .85rem 1.6rem; text-shadow: none; }
+.hs-p3 .btn-hero-ghost { background: rgba(0,0,0,.45); }
+.hs .hero-score-bar { opacity: 0; transform: translateY(100%); will-change: opacity, transform; }
+
+.hs-hint { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 2; font-size: .75rem; color: #ddd; text-align: center; letter-spacing: .08em; }
+.hs-hint i { display: block; width: 2px; height: 34px; margin: 8px auto 0; background: linear-gradient(var(--gold), transparent); animation: hsDrop 1.6s infinite; }
+@keyframes hsDrop { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 100% { transform: scaleY(0); transform-origin: bottom } }
+.hs-bar { position: absolute; right: 14px; top: 50%; width: 3px; height: 28%; transform: translateY(-50%); background: rgba(255,255,255,.15); border-radius: 3px; z-index: 2; }
+.hs-bar i { display: block; width: 100%; height: 0; background: var(--gold); border-radius: 3px; }
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .hs-box .hs-crest { left: 31.5%; width: 36%; top: 26%; }
+}
+/* Phones */
+@media (max-width: 767px) {
+  .hs { --hs-top: 54px; --hs-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); height: 300vh; }
+  .hs-box .hs-crest { left: 27.4%; width: 44%; top: 25%; }
+  .hs-p1 { bottom: 14%; right: 16px; }
+  .hs-title { font-size: clamp(3.4rem, 17vw, 5rem); }
+  .hs-sub { font-size: .9rem; }
+  .hs-p2 { top: 12%; left: 16px; }
+  .hs-h2 { font-size: clamp(2.4rem, 12vw, 3.2rem); }
+  .hs-p3 { bottom: 92px; }
+  .hs-p3 .hero-ctas { flex-direction: column; align-items: center; gap: .6rem; max-width: none; }
+  .hs-p3 .btn-hero-primary, .hs-p3 .btn-hero-ghost { min-width: 220px; text-align: center; padding: .8rem 1.4rem; font-size: .85rem; }
+  .hs-bar { right: 8px; }
+}
+/* Phones in landscape */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hs { --hs-top: 46px; }
+  .hs-stage { min-height: 300px; }
+  .hs-box .hs-crest { left: 40%; width: 20%; top: 30%; }
+  .hs-p3 { bottom: 70px; }
+  .hs-p3 .hero-ctas { flex-direction: row; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hs-hint i { animation: none; }
+}

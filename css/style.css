@@ -1803,7 +1803,7 @@ ul { list-style:none; }
 /* Mobile (≤767px) — full mobile layout */
 @media (max-width: 767px) {
   /* Prevent any horizontal overflow */
-  html, body { overflow-x: hidden; max-width: 100%; }
+  html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
 
   /* Body offset for fixed bottom nav */
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
@@ -1975,7 +1975,7 @@ ul { list-style:none; }
   /* ── 1. Barres cachées → récupère ~80px de hauteur ── */
   .announce-bar { display: none !important; }
   .bottom-nav   { display: none !important; }
-  body          { padding-bottom: 0 !important; overflow-x: hidden; }
+  body          { padding-bottom: 0 !important; overflow-x: hidden; overflow-x: clip; }
 
   /* ── 2. Navbar compact (46px) ── */
   .navbar        { height: 46px; padding: 0 1.25rem; gap: 1rem; }

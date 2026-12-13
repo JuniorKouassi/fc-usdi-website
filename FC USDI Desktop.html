@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/hero-scroll.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css" crossorigin="anonymous" />
   <meta name="description" content="Union Sportive de la Diaspora FC — club de football et centre de formation en Côte d'Ivoire : résultats, équipes, fiches joueurs et détection de talents." />
@@ -102,65 +103,55 @@
   <a href="https://wa.me/+436607118373" target="_blank" class="nav-drawer-join" data-i18n="nav.join">Rejoindre</a>
 </div>
 
-<!-- HERO -->
-<section class="hero">
-  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="video/hero-poster.jpg" aria-hidden="true">
-    <source src="video/hero.mp4" type="video/mp4">
-  </video>
-  <div class="hero-overlay-left"></div>
-  <div class="hero-overlay-bottom"></div>
+<!-- HERO (scroll-driven: js/hero-scroll.js) -->
+<section class="hs" id="hero">
+  <div class="hs-stage">
+    <div class="hs-box" aria-hidden="true">
+      <img class="hs-dep" src="img/hero/stade-depart.jpg" alt="" fetchpriority="high" />
+      <img class="hs-fin" src="img/hero/stade-fin.jpg" alt="" loading="eager" />
+      <img class="hs-crest" src="img/hero/blason.png" alt="" loading="eager" />
+    </div>
+    <div class="hs-shade"></div>
 
-  <!-- LION WATERMARK -->
-  <div class="lion-watermark" aria-hidden="true">
-    <div class="lion-w lion-w1"></div>
-    <div class="lion-w lion-w2"></div>
-    <div class="lion-w lion-w3"></div>
-    <div class="lion-w lion-w4"></div>
-    <div class="lion-w lion-w5"></div>
-    <div class="lion-w lion-w6"></div>
-    <div class="lion-w lion-w7"></div>
-    <div class="lion-w lion-w8"></div>
-    <div class="lion-w lion-w9"></div>
-  </div>
+    <div class="hs-card hs-p1">
+      <div class="hs-season" data-i18n="hero.season">⚽ Saison 2026 / 2027</div>
+      <h1 class="hs-title" data-i18n-html="hero.title">ENSEMBLE<br /><em>ON VA</em><br />PLUS LOIN</h1>
+      <p class="hs-sub" data-i18n="hero.subtitle">Club de Football · Centre de Formation · Détection de Talents</p>
+    </div>
 
-  <div class="hero-content">
-    <div class="hero-main">
-      <div class="hero-season" data-i18n="hero.season">⚽ Saison 2026 / 2027</div>
-      <!-- Title row: title + badge sit side-by-side on mobile -->
-      <div class="hero-title-row">
-        <h1 class="hero-title" data-i18n-html="hero.title">
-          ENSEMBLE<br /><em>ON VA</em><br />PLUS LOIN
-        </h1>
-        <div class="hero-badge-wrap">
-          <div class="hero-badge-ring">
-            <img src="img/logo.png" alt="USDI FC" class="hero-badge-logo" />
-          </div>
-        </div>
-      </div>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">Club de Football · Centre de Formation · Détection de Talents</p>
+    <div class="hs-card hs-p2">
+      <h2 class="hs-h2" data-i18n-html="hero.fam.title">Une famille,<br />trois équipes</h2>
+      <p class="hs-sub" data-i18n="hero.fam.sub">Des jeunes du centre de formation jusqu'aux seniors.</p>
+      <div class="hs-teams"><span>Seniors</span><span>U20</span><span>U17</span></div>
+    </div>
+
+    <div class="hs-card hs-p3">
       <div class="hero-ctas">
         <a href="https://youtu.be/dxUdnCNXiu0?si=s-A_6BBn8gPugwDK" target="_blank" rel="noopener" class="btn-hero-primary" data-i18n="hero.cta1">▶ Voir les temps forts</a>
         <a href="#fixtures" class="btn-hero-ghost" data-i18n="hero.cta2">Prochains matchs</a>
       </div>
     </div>
-  </div>
 
-  <!-- SCORE BAR -->
-  <div class="hero-score-bar">
-    <div class="score-item">
-      <div class="score-label" data-i18n="hero.last">Dernier résultat</div>
-      <div class="score-value">FC USDI <span class="highlight">0 – 0</span> FC AFFALA</div>
-      <div class="score-sub" data-i18n="hero.last.sub1">Amical · 1er Novembre 2026</div>
-    </div>
-    <div class="score-item">
-      <div class="score-label" data-i18n="hero.prev">Résultat précédent</div>
-      <div class="score-value">AS Denguélé <span class="highlight">0 – 0</span> FC USDI</div>
-      <div class="score-sub" data-i18n="hero.last.sub2">Amical · 7 Octobre 2026</div>
-    </div>
-    <div class="score-item">
-      <div class="score-label" data-i18n="hero.next">Prochain match</div>
-      <div class="score-value" data-i18n="hero.next.tbd">À déterminer</div>
-      <div class="score-sub" data-i18n="hero.next.sub">Date à confirmer</div>
+    <div class="hs-hint"><span data-i18n="hero.scroll">Faites défiler</span><i></i></div>
+    <div class="hs-bar" aria-hidden="true"><i></i></div>
+
+    <!-- SCORE BAR -->
+    <div class="hero-score-bar">
+      <div class="score-item">
+        <div class="score-label" data-i18n="hero.last">Dernier résultat</div>
+        <div class="score-value">FC USDI <span class="highlight">0 – 0</span> FC AFFALA</div>
+        <div class="score-sub" data-i18n="hero.last.sub1">Amical · 1er Novembre 2026</div>
+      </div>
+      <div class="score-item">
+        <div class="score-label" data-i18n="hero.prev">Résultat précédent</div>
+        <div class="score-value">AS Denguélé <span class="highlight">0 – 0</span> FC USDI</div>
+        <div class="score-sub" data-i18n="hero.last.sub2">Amical · 7 Octobre 2026</div>
+      </div>
+      <div class="score-item">
+        <div class="score-label" data-i18n="hero.next">Prochain match</div>
+        <div class="score-value" data-i18n="hero.next.tbd">À déterminer</div>
+        <div class="score-sub" data-i18n="hero.next.sub">Date à confirmer</div>
+      </div>
     </div>
   </div>
 </section>
@@ -407,6 +398,7 @@
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script src="js/i18n.js"></script>
+<script src="js/hero-scroll.js"></script>
 <!-- hero-shader.js disabled: hero now uses video -->
 <script>
   // News small cards

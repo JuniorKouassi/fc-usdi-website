@@ -64,6 +64,9 @@ const T = {
     'hero.next.sub':      'Date à confirmer',
     'hero.champ':         'Championnat',
     'hero.champ.sub':     'Ligue 1 Côte d\'Ivoire',
+    'hero.fam.title':     'Une famille,<br />trois équipes',
+    'hero.fam.sub':       'Des jeunes du centre de formation jusqu\'aux seniors.',
+    'hero.scroll':        'Faites défiler',
     'hero.ticket':        'Billetterie →',
 
     /* Ticker */
@@ -345,6 +348,9 @@ const T = {
     'hero.next.sub':      'Date to be confirmed',
     'hero.champ':         'Championship',
     'hero.champ.sub':     'Ligue 1 Côte d\'Ivoire',
+    'hero.fam.title':     'One family,<br />three teams',
+    'hero.fam.sub':       'From our academy youngsters to the seniors.',
+    'hero.scroll':        'Scroll',
     'hero.ticket':        'Tickets →',
 
     /* Ticker */
