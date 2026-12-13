@@ -36,6 +36,8 @@
   will-change: transform, opacity;
 }
 .hs-box .hs-fin, .hs-box .hs-crest { opacity: 0; }
+.hs-box .hs-dep { transform-origin: 53% 66%; }
+.hs-box .hs-fin { transform-origin: 50% 62%; }
 .hs-box .hs-crest { inset: auto; left: 34.6%; top: 27%; width: 30%; height: auto; }
 .hs-shade {
   position: absolute;

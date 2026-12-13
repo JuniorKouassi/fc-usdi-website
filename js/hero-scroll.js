@@ -14,11 +14,11 @@
 
   function draw(t) {
     var a = ease(seg(t, 0, .55));
-    dep.style.transform = 'scale(' + (1 + a * 2.2) + ') translateY(' + (-a * 3) + '%)';
-    var x = seg(t, .42, .62);
+    dep.style.transform = 'scale(' + (1 + a * .7) + ') translateY(' + (-a * 2) + '%)';
+    var x = seg(t, .34, .56);
     dep.style.opacity = 1 - x;
     fin.style.opacity = x;
-    fin.style.transform = 'scale(' + (1.6 - ease(seg(t, .42, .78)) * .6) + ')';
+    fin.style.transform = 'scale(' + (1.25 - ease(seg(t, .34, .78)) * .25) + ')';
     var c = ease(seg(t, .62, .86));
     crest.style.opacity = c;
     crest.style.transform = 'translateY(' + (1 - c) * 14 + '%) rotateY(' + (1 - c) * 120 + 'deg) scale(' + (.7 + c * .3) + ')';
