@@ -14,7 +14,7 @@ const PLAYER_SHEETS = [
     photo: 'img/players/boubacar-junior-kone.jpg',
     height: 'sheet.h.kone',
     weight: '80 kg',
-    club: 'Espoir de Koumassi',
+    club: 'Espoir de Koumassi (D3)',
     pos: 'sheet.pos.cb',
     foot: 'sheet.foot.left',
     video: 'https://youtu.be/XGRyCkb25ys'
@@ -36,7 +36,7 @@ const PLAYER_SHEETS = [
     photo: 'img/players/tony-guede.jpg',
     height: 'sheet.h.guede',
     weight: '80 kg',
-    club: 'Espoir de Koumassi',
+    club: 'Espoir de Koumassi (D3)',
     pos: 'sheet.pos.st',
     foot: 'sheet.foot.right',
     video: 'https://youtu.be/Z0TVw_7T9AQ'
@@ -146,7 +146,7 @@ const PLAYER_SHEETS = [
     photo: 'img/players/franck-yeboua.jpg',
     height: 'sheet.h.yeboua',
     weight: '70 kg',
-    club: 'Espoir de Koumassi',
+    club: 'Espoir de Koumassi (D3)',
     pos: 'sheet.pos.cb',
     foot: 'sheet.foot.right',
     traits: 'sheet.t.yeboua'
