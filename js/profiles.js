@@ -139,6 +139,17 @@ const PLAYER_SHEETS = [
     foot: 'sheet.foot.right',
     traits: 'sheet.t.digbe',
     video: 'https://youtu.be/9p9v4WbKfA4'
+  },
+  {
+    first: 'Franck',
+    last: 'YEBOUA',
+    photo: 'img/players/franck-yeboua.jpg',
+    height: 'sheet.h.yeboua',
+    weight: '70 kg',
+    club: 'Espoir de Koumassi',
+    pos: 'sheet.pos.cb',
+    foot: 'sheet.foot.right',
+    traits: 'sheet.t.yeboua'
   }
 ];
 
