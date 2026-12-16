@@ -211,8 +211,10 @@ function playerId(p) {
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+// Share link = the player's own page (joueurs/<slug>.html, made by tools/player-share-pages.cjs):
+// it gives social networks the player's preview picture, then opens this sheet.
 function playerLink(p) {
-  return new URL('profiles.html', location.href).href.split('#')[0] + '#' + playerId(p);
+  return 'https://fcusdi.org/joueurs/' + playerId(p);
 }
 
 function shareHTML(p) {
