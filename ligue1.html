@@ -11,19 +11,20 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="css/ligue1.css" />
+  <link rel="stylesheet" href="css/championnat.css?v=1" />
   <meta name="description" content="Ligue 1 Côte d'Ivoire : classement, résultats et prochains matchs, mis à jour automatiquement — USDI FC" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="USDI FC" />
   <meta property="og:title" content="Ligue 1 Côte d'Ivoire — USDI FC" />
   <meta property="og:description" content="Ligue 1 Côte d'Ivoire : classement, résultats et prochains matchs, mis à jour automatiquement — USDI FC" />
-  <meta property="og:url" content="https://fcusdi.org/ligue1.html" />
-  <meta property="og:image" content="https://fcusdi.org/img/share/pages/ligue1.jpg" />
+  <meta property="og:url" content="https://fcusdi.org/ligue1" />
+  <meta property="og:image" content="https://fcusdi.org/img/share/pages/ligue-1.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ligue 1 Côte d'Ivoire — USDI FC" />
   <meta name="twitter:description" content="Ligue 1 Côte d'Ivoire : classement, résultats et prochains matchs, mis à jour automatiquement — USDI FC" />
-  <meta name="twitter:image" content="https://fcusdi.org/img/share/pages/ligue1.jpg" />
+  <meta name="twitter:image" content="https://fcusdi.org/img/share/pages/ligue-1.jpg" />
 </head>
 <body>
 
@@ -57,7 +58,7 @@
     <li><a href="FC USDI Desktop.html#news" data-i18n="nav.news"><i class="fa-solid fa-newspaper"></i>Actualités</a></li>
     <li><a href="teams.html" data-i18n="nav.team"><i class="fa-solid fa-shield-halved"></i>Équipe</a></li>
     <li><a href="FC USDI Desktop.html#fixtures" data-i18n="nav.results"><i class="fa-solid fa-futbol"></i>Résultats</a></li>
-    <li><a href="ligue1.html" class="active" data-i18n="nav.ligue1"><i class="fa-solid fa-trophy"></i>Ligue 1</a></li>
+    <li><a href="championnat.html" class="active" data-i18n="nav.ligue1"><i class="fa-solid fa-trophy"></i>Championnat</a></li>
     <li><a href="FC USDI Desktop.html#club" data-i18n="nav.club"><i class="fa-solid fa-star"></i>Club</a></li>
   </ul>
   <div class="nav-actions">
@@ -85,7 +86,7 @@
     <a href="FC USDI Desktop.html#news" data-i18n="nav.news" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-newspaper"></i>Actualités</a>
     <a href="teams.html" data-i18n="nav.team" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-shield-halved"></i>Équipe</a>
     <a href="FC USDI Desktop.html#fixtures" data-i18n="nav.results" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-futbol"></i>Résultats</a>
-    <a href="ligue1.html" class="active" data-i18n="nav.ligue1" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-trophy"></i>Ligue 1</a>
+    <a href="championnat.html" class="active" data-i18n="nav.ligue1" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-trophy"></i>Championnat</a>
     <a href="FC USDI Desktop.html#club" data-i18n="nav.club" onclick="document.getElementById('nav-drawer').classList.remove('open')"><i class="fa-solid fa-star"></i>Club</a>
   </div>
   <div class="nav-drawer-lang">
@@ -102,6 +103,7 @@
 <div class="page-header">
   <div class="section-wrap l1-head">
     <div>
+      <div class="ch-crumb"><a href="championnat.html" data-i18n="ch.crumb">Championnat</a> › Ligue 1</div>
       <h1 data-i18n-html="l1.title">Ligue 1 <span>Côte d'Ivoire</span></h1>
       <p data-i18n="l1.sub">Classement, résultats et prochains matchs de l'élite ivoirienne</p>
     </div>
@@ -154,6 +156,13 @@
   </div>
 </section>
 
+<!-- SHARE THIS PAGE -->
+<section class="page-share-wrap">
+  <div class="section-wrap">
+    <div class="pf-share page-share" data-share></div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="footer">
   <div class="section-wrap">
@@ -201,7 +210,8 @@
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script src="js/ligue1.js"></script>
-<script src="js/i18n.js"></script>
+<script src="js/share-bar.js?v=1"></script>
+<script src="js/i18n.js?v=3"></script>
 
 </body>
 </html>
