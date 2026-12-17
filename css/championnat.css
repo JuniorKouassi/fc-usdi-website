@@ -45,3 +45,9 @@ a.ch-card:hover { border-color:var(--gold); transform:translateY(-3px); }
   .ch-cards { grid-template-columns:1fr; }
   .ch-card { min-height:0; }
 }
+
+/* "Coming soon" box (Ligue 2 page until its data source is ready) */
+.l2-soon { max-width:640px; margin:0.5rem auto 1rem; background:var(--black-light); border:1px solid var(--dark); border-top:2px solid var(--gold); padding:2.6rem 1.6rem; text-align:center; }
+.l2-soon .ch-tag { display:inline-block; }
+.l2-soon h2 { font:2.5rem/1 var(--font-display); letter-spacing:0.04em; margin:0.9rem 0 0.5rem; }
+.l2-soon p { color:var(--gray-4); max-width:440px; margin:0 auto 1.4rem; font-size:0.92rem; }
