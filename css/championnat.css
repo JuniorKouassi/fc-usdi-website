@@ -51,3 +51,19 @@ a.ch-card:hover { border-color:var(--gold); transform:translateY(-3px); }
 .l2-soon .ch-tag { display:inline-block; }
 .l2-soon h2 { font:2.5rem/1 var(--font-display); letter-spacing:0.04em; margin:0.9rem 0 0.5rem; }
 .l2-soon p { color:var(--gray-4); max-width:440px; margin:0 auto 1.4rem; font-size:0.92rem; }
+
+/* Group standings (Ligue 3, later Ligue 2) */
+.st-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:1.5rem; align-items:start; }
+.st-box { scroll-margin-top:80px; }
+.st-table td.st-club { white-space:normal; min-width:150px; font-weight:600; }
+.st-pos { display:inline-grid; place-items:center; width:24px; height:24px; font-size:0.75rem; font-weight:700; background:#1c1c1c; }
+.st-table tr.st-up td:first-child { box-shadow:inset 3px 0 0 var(--green, #2fb36e); }
+.st-table tr.st-up .st-pos { background:var(--green, #2fb36e); color:#000; }
+.st-table tr.st-down td:first-child { box-shadow:inset 3px 0 0 #e5484d; }
+.st-table tr.st-down .st-pos { background:#e5484d; color:#fff; }
+.st-pts { font:1.15rem/1 var(--font-display); color:var(--gold); letter-spacing:0.03em; }
+.st-legend { display:flex; gap:1.2rem; flex-wrap:wrap; font-size:0.75rem; color:var(--gray-3); margin-top:1.2rem; }
+.st-legend span::before { content:""; display:inline-block; width:10px; height:10px; margin-right:0.45rem; vertical-align:-1px; }
+.st-legend .up::before { background:var(--green, #2fb36e); }
+.st-legend .down::before { background:#e5484d; }
+@media (max-width: 900px) { .st-grid { grid-template-columns:1fr; } }
