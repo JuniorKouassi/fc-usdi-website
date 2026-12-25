@@ -14,7 +14,7 @@ window.USDI_STANDINGS = {
       ["US des Fermiers d'Agnibilékrou",  9, 4, 4, 1,  7,  3, 16],
       ['Ivoire Académie',                 8, 4, 1, 3, 14,  8, 13],
       ['Espoir Koumassi',                 9, 3, 3, 3,  9, 12, 12],
-      ['Internal Camdine Football',       9, 2, 5, 2,  9,  9, 11],
+      ['International Camdine Football',  9, 2, 5, 2,  9,  9, 11],
       ['Les Seraphins',                   9, 2, 3, 4,  6, 10,  9],
       ['FC Nanfana',                      9, 1, 4, 4,  4, 10,  7],
       ['Cosmos FC',                       9, 2, 1, 6, 10, 17,  7],
