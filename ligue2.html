@@ -11,20 +11,20 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="css/ligue1.css" />
-  <link rel="stylesheet" href="css/championnat.css?v=3" />
-  <meta name="description" content="Ligue 2 Côte d'Ivoire : le classement et les résultats arrivent bientôt sur le site — USDI FC" />
+  <link rel="stylesheet" href="css/championnat.css?v=4" />
+  <meta name="description" content="Ligue 2 Côte d'Ivoire : classement des poules, saison 2026/27 — USDI FC" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="USDI FC" />
   <meta property="og:title" content="Ligue 2 Côte d'Ivoire — USDI FC" />
-  <meta property="og:description" content="Ligue 2 Côte d'Ivoire : le classement et les résultats arrivent bientôt sur le site — USDI FC" />
+  <meta property="og:description" content="Ligue 2 Côte d'Ivoire : classement des poules, saison 2026/27 — USDI FC" />
   <meta property="og:url" content="https://fcusdi.org/ligue2" />
-  <meta property="og:image" content="https://fcusdi.org/img/share/pages/ligue-2-bientot.jpg" />
+  <meta property="og:image" content="https://fcusdi.org/img/share/pages/ligue-2-classement.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ligue 2 Côte d'Ivoire — USDI FC" />
-  <meta name="twitter:description" content="Ligue 2 Côte d'Ivoire : le classement et les résultats arrivent bientôt sur le site — USDI FC" />
-  <meta name="twitter:image" content="https://fcusdi.org/img/share/pages/ligue-2-bientot.jpg" />
+  <meta name="twitter:description" content="Ligue 2 Côte d'Ivoire : classement des poules, saison 2026/27 — USDI FC" />
+  <meta name="twitter:image" content="https://fcusdi.org/img/share/pages/ligue-2-classement.jpg" />
 </head>
 <body>
 
@@ -101,10 +101,17 @@
 
 <!-- PAGE HEADER -->
 <div class="page-header">
-  <div class="section-wrap">
-    <div class="ch-crumb"><a href="championnat.html" data-i18n="ch.crumb">Championnat</a> › Ligue 2</div>
-    <h1 data-i18n-html="l2.title">Ligue 2 <span>Côte d'Ivoire</span></h1>
-    <p data-i18n="l2.sub">Poule A, Poule B et phase finale.</p>
+  <div class="section-wrap l1-head">
+    <div>
+      <div class="ch-crumb"><a href="championnat.html" data-i18n="ch.crumb">Championnat</a> › Ligue 2</div>
+      <h1 data-i18n-html="l2.title">Ligue 2 <span>Côte d'Ivoire</span></h1>
+      <p data-i18n="l2.sub">Classement des deux poules de la deuxième division ivoirienne.</p>
+    </div>
+    <div class="l1-meta">
+      <span class="l1-chip"><span data-i18n="l1.season">Saison</span> <b id="l2-season">–</b></span>
+      <span class="l1-chip"><span data-i18n="l1.matchday">Journée</span> <b id="l2-md">–</b></span>
+      <span class="l1-chip"><span data-i18n="l1.updated">Mis à jour</span> <b id="l2-updated">–</b></span>
+    </div>
   </div>
 </div>
 
@@ -113,12 +120,30 @@
 
 <section class="l1-section">
   <div class="section-wrap">
-    <div class="l2-soon">
-      <span class="ch-tag off" data-i18n="ch.l2.tag">Bientôt</span>
-      <h2 data-i18n="l2.soon.title">Bientôt disponible</h2>
-      <p data-i18n="l2.soon">Le classement et les résultats de la Ligue 2 arrivent bientôt sur le site de l'USDI FC.</p>
-      <a class="l2-btn" href="championnat.html" data-i18n="l2.back">← Retour au championnat</a>
+    <div class="l1-tabs" role="tablist">
+      <button type="button" class="l1-tab" role="tab" data-g="A" aria-selected="false" data-i18n="l2.cat.a">Poule A</button>
+      <button type="button" class="l1-tab" role="tab" data-g="B" aria-selected="true" data-i18n="l2.cat.b">Poule B</button>
     </div>
+
+    <div class="l1-box">
+      <div class="l1-boxh"><h2 id="l2-name">Poule B</h2><small id="l2-count"></small></div>
+      <div class="l1-scroll" id="l2-table"><table class="l1-table">
+        <thead><tr>
+          <th>#</th><th class="hs" data-i18n="l2.c.move">Évol.</th><th class="l" data-i18n="l1.c.club">Club</th><th data-i18n="l1.c.p">J</th>
+          <th class="hs" data-i18n="l2.c.gf">BP</th><th class="hs" data-i18n="l2.c.ga">BC</th>
+          <th data-i18n="l1.c.gd">Diff</th><th data-i18n="l1.c.pts">Pts</th>
+        </tr></thead>
+        <tbody id="l2-rows"></tbody>
+      </table></div>
+      <p class="l1-empty" id="l2-empty" data-i18n="l2.group.soon" hidden>Le classement de cette poule arrive bientôt.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SHARE THIS PAGE -->
+<section class="page-share-wrap">
+  <div class="section-wrap">
+    <div class="pf-share page-share" data-share></div>
   </div>
 </section>
 
@@ -168,8 +193,10 @@
 
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
+<script src="data/ligue2.js?v=1"></script>
+<script src="js/ligue2.js?v=2"></script>
 <script src="js/share-bar.js?v=1"></script>
-<script src="js/i18n.js?v=5"></script>
+<script src="js/i18n.js?v=6"></script>
 
 </body>
 </html>

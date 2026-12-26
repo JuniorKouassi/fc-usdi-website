@@ -67,3 +67,11 @@ a.ch-card:hover { border-color:var(--gold); transform:translateY(-3px); }
 .st-legend .up::before { background:var(--green, #2fb36e); }
 .st-legend .down::before { background:#e5484d; }
 @media (max-width: 900px) { .st-grid { grid-template-columns:1fr; } }
+
+/* Ligue 2: club logos (white ground, cut from the standings picture) and places moved */
+.l2-badge { width:28px; height:28px; padding:2px; background:#fff; border-radius:4px; }
+.l2-mv { font-size:0.74rem; font-weight:700; color:var(--gray-3); }
+.l2-mv.up { color:var(--green, #2fb36e); }
+.l2-mv.down { color:#e5484d; }
+#l2-table[hidden], #l2-empty[hidden] { display:none; }
+@media (max-width:600px) { .l2-badge { width:24px; height:24px; } }
