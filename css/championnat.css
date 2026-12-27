@@ -74,4 +74,4 @@ a.ch-card:hover { border-color:var(--gold); transform:translateY(-3px); }
 .l2-mv.up { color:var(--green, #2fb36e); }
 .l2-mv.down { color:#e5484d; }
 #l2-table[hidden], #l2-empty[hidden] { display:none; }
-@media (max-width:600px) { .l2-badge { width:24px; height:24px; } }
+@media (max-width:600px) { .l2-badge { width:24px; height:24px; } #l2-table .l1-clubc span { white-space:normal; line-height:1.25; } }

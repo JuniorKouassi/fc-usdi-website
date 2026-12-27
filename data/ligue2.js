@@ -4,9 +4,24 @@
    A group with no rows shows "coming soon". */
 window.USDI_LIGUE2 = {
   season: '2026 / 2027',
-  updated: '2026-12-26',
+  updated: '2026-12-27',
   groups: [
-    { id: 'A', matchday: null, provisional: false, rows: [] },
+    { id: 'A', matchday: 13, provisional: true, rows: [
+      ['SC Gagnoa', 'sc-gagnoa', 12, 18, 11, 23, 0],
+      ['FC OSA', 'fc-osa', 12, 14, 10, 21, 0],
+      ['CO Bouaflé', 'co-bouafle', 13, 12, 11, 21, 4],
+      ['AS Athletic', 'as-athletic', 12, 17, 13, 20, 0],
+      ['AS Denguélé', 'as-denguele', 12, 15, 11, 20, -2],
+      ['Africa Sports', 'africa-sports', 12, 14, 10, 20, -1],
+      ['Don Koff FC', 'don-koff', 12, 19, 15, 18, -1],
+      ['Leader Foot AC', 'leader-foot', 12, 16, 15, 16, 0],
+      ['Leader Sporting Club Marcory', 'leader-marcory', 13, 10, 14, 16, 1],
+      ["JAC d'Angré", 'jac-angre', 12, 17, 18, 13, -1],
+      ['AS Divo', 'as-divo', 13, 11, 17, 12, 0],
+      ['Sirocco FC', 'sirocco', 12, 14, 19, 10, 0],
+      ['Lanfiara Sport', 'lanfiara', 12, 8, 14, 10, 0],
+      ['AS Tanda', 'as-tanda', 13, 7, 14, 10, 0]
+    ] },
     { id: 'B', matchday: 13, provisional: true, rows: [
       ['WAC',                    'wac',             13, 15,  6, 24,  1],
       ['Siguilolo FC Séguéla',   'siguilolo',       12, 15,  9, 23, -1],
