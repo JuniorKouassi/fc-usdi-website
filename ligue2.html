@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="css/ligue1.css" />
-  <link rel="stylesheet" href="css/championnat.css?v=5" />
+  <link rel="stylesheet" href="css/championnat.css?v=6" />
   <meta name="description" content="Ligue 2 Côte d'Ivoire : classement des poules, saison 2026/27 — USDI FC" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="USDI FC" />
@@ -127,7 +127,7 @@
 
     <div class="l1-box">
       <div class="l1-boxh"><h2 id="l2-name">Poule B</h2><small id="l2-count"></small></div>
-      <div class="l1-scroll" id="l2-table"><table class="l1-table">
+      <div class="l1-scroll" id="l2-table"><table class="l1-table st-table">
         <thead><tr>
           <th>#</th><th class="hs" data-i18n="l2.c.move">Évol.</th><th class="l" data-i18n="l1.c.club">Club</th><th data-i18n="l1.c.p">J</th>
           <th class="hs" data-i18n="l2.c.gf">BP</th><th class="hs" data-i18n="l2.c.ga">BC</th>
@@ -136,6 +136,10 @@
         <tbody id="l2-rows"></tbody>
       </table></div>
       <p class="l1-empty" id="l2-empty" data-i18n="l2.group.soon" hidden>Le classement de cette poule arrive bientôt.</p>
+    </div>
+    <div class="st-legend" id="l2-legend">
+      <span class="up" data-i18n="st.up">Accession</span>
+      <span class="down" data-i18n="st.down">Relégation</span>
     </div>
   </div>
 </section>
@@ -193,8 +197,8 @@
 
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
-<script src="data/ligue2.js?v=2"></script>
-<script src="js/ligue2.js?v=2"></script>
+<script src="data/ligue2.js?v=3"></script>
+<script src="js/ligue2.js?v=3"></script>
 <script src="js/share-bar.js?v=1"></script>
 <script src="js/i18n.js?v=7"></script>
 

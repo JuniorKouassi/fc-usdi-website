@@ -24,8 +24,9 @@
     $('l2-count').textContent = has ? group.rows.length + ' ' + tr('l1.clubs') + (group.provisional ? ' · ' + tr('l2.prov') : '') : '';
     $('l2-rows').innerHTML = group.rows.map((r, i) => {
       const gd = r[3] - r[4];
-      return `<tr>
-        <td class="pos">${i + 1}</td>
+      const zone = i < D.promoted ? 'st-up' : i >= group.rows.length - D.relegated ? 'st-down' : '';
+      return `<tr class="${zone}">
+        <td><span class="st-pos">${i + 1}</span></td>
         <td class="hs">${move(r[6])}</td>
         <td class="l club"><div class="l1-clubc"><img class="l1-badge l2-badge" src="img/clubs/${esc(r[1])}.png" alt="" loading="lazy"><span>${esc(r[0])}</span></div></td>
         <td>${r[2]}</td><td class="hs">${r[3]}</td><td class="hs">${r[4]}</td>
@@ -33,6 +34,7 @@
     }).join('');
     $('l2-table').hidden = !has;
     $('l2-empty').hidden = has;
+    $('l2-legend').hidden = !has;
     document.querySelectorAll('.l1-tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.g === group.id)));
   }
 

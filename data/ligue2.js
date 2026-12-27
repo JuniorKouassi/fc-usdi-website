@@ -5,6 +5,8 @@
 window.USDI_LIGUE2 = {
   season: '2026 / 2027',
   updated: '2026-12-27',
+  promoted: 1,     // first of each group goes up to Ligue 1
+  relegated: 1,    // last of each group goes down to Ligue 3
   groups: [
     { id: 'A', matchday: 13, provisional: true, rows: [
       ['SC Gagnoa', 'sc-gagnoa', 12, 18, 11, 23, 0],
