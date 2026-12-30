@@ -150,6 +150,17 @@ const PLAYER_SHEETS = [
     pos: 'sheet.pos.cb',
     foot: 'sheet.foot.right',
     traits: 'sheet.t.yeboua'
+  },
+  {
+    first: 'Ismael',
+    last: 'KIMA',
+    photo: 'img/players/ismael-kima.jpg',
+    height: 'sheet.h.kima',
+    weight: '70 kg',
+    club: 'Union Sportive de la Diaspora',
+    pos: 'sheet.pos.cb',
+    foot: 'sheet.foot.right',
+    traits: 'sheet.t.kima'
   }
 ];
 

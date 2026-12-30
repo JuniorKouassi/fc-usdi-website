@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const SITE = process.env.SITE || 'https://fcusdi.org';   // SITE=http://localhost:8080 to use a local copy
 const PORT = 9300 + Math.floor(Math.random() * 500);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -47,12 +48,13 @@ try {
   const send = (method, params = {}) => new Promise(r => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
 
   await send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 630, deviceScaleFactor: 2, mobile: false });
-  await send('Page.navigate', { url: 'https://fcusdi.org/profiles' }); await sleep(3000);
+  await send('Page.navigate', { url: SITE + '/profiles' }); await sleep(3000);
   await send('Runtime.evaluate', { expression: "localStorage.setItem('usdilang','fr')" });
   const out = join(ROOT, 'img/share/players');
   mkdirSync(out, { recursive: true });
   for (const s of slugs) {
-    await send('Page.navigate', { url: 'https://fcusdi.org/profiles#' + s }); await sleep(5000);
+    await send('Page.navigate', { url: 'about:blank' }); await sleep(300);   // full reload, so the page opens in French
+    await send('Page.navigate', { url: SITE + '/profiles#' + s }); await sleep(5000);
     // Sheet at the top, just under the sticky bar with the club logo
     await send('Runtime.evaluate', { expression: "document.documentElement.style.scrollBehavior='auto';const c=[...document.querySelectorAll('.pf-card')].find(e=>e.offsetParent);scrollTo(0,c.getBoundingClientRect().top+scrollY-60)" });
     await sleep(900);
