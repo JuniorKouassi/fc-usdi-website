@@ -156,7 +156,7 @@ const PLAYER_SHEETS = [
     last: 'KIMA',
     photo: 'img/players/ismael-kima.jpg',
     height: 'sheet.h.kima',
-    weight: '70 kg',
+    weight: '64 kg',
     club: 'Union Sportive de la Diaspora',
     pos: 'sheet.pos.cb',
     foot: 'sheet.foot.right',
