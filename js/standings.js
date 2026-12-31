@@ -23,14 +23,15 @@
   D.groups.forEach(function (g) {
     var n = g.rows.length;
     var rows = g.rows.map(function (r, i) {
-      var diff = r[5] - r[6];
+      var known = r[5] != null;   // goals unknown: the difference is given in r[8]
+      var diff = known ? r[5] - r[6] : r[8];
       var zone = i < D.promoted ? ' st-up' : (i >= n - D.relegated ? ' st-down' : '');
       return '<tr class="' + zone.trim() + '">' +
         '<td><span class="st-pos">' + (i + 1) + '</span></td>' +
         '<td class="l st-club">' + esc(r[0]) + '</td>' +
         '<td>' + r[1] + '</td>' +
         '<td class="hs">' + r[2] + '</td><td class="hs">' + r[3] + '</td><td class="hs">' + r[4] + '</td>' +
-        '<td class="hs">' + r[5] + ':' + r[6] + '</td>' +
+        '<td class="hs">' + (known ? r[5] + ':' + r[6] : '–') + '</td>' +
         '<td>' + (diff > 0 ? '+' : '') + diff + '</td>' +
         '<td class="st-pts">' + r[7] + '</td>' +
       '</tr>';
